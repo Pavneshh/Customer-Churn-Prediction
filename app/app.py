@@ -23,7 +23,7 @@ st.caption("AI-powered customer retention and churn risk analysis")
 # -------------------------------------------------
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-MODEL_PATH = BASE_DIR / "models" / "best_churn_model.joblib"
+MODEL_PATH = BASE_DIR / "models" / "best_churn_model_v2.joblib"
 
 @st.cache_resource
 def load_model():
