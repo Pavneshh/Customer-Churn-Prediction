@@ -18,10 +18,10 @@ data/raw/*.csv
 
 # Model Files
 *.pkl
-*.joblib
+#*.joblib
 
 # Processed Data
-data/processed/
+##data/processed/
 
 # IDE
 .vscode/
