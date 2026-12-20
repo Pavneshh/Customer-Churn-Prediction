@@ -1,0 +1,4 @@
+Feature,Lower_Bound,Upper_Bound,Outlier_Count,Outlier_Percentage
+tenure,-60.0,124.0,0,0.0
+MonthlyCharges,-46.02,171.38,0,0.0
+TotalCharges,-4688.48,8884.67,0,0.0
