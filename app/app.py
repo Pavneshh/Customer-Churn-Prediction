@@ -545,7 +545,7 @@ if "bulk_results" in st.session_state:
         data=csv_data,
         file_name="customer_churn_predictions.csv",
         mime="text/csv",
-        use_container_width=True
+        width="stretch"
     )
 
 
